@@ -2,7 +2,7 @@
 import HomeView from '../views/HomeView.vue'
 
 const routes = [
-    { path: '/', component: HomeView, name: 'home' },
+    { path: '/DyD/', component: HomeView, name: 'home' },
 ]
 
 export default routes

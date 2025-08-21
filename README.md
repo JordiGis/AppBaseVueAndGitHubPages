@@ -1,6 +1,6 @@
-# Aplicación Base Vue.js
+# Aplicación Base Vue.js + GitHub Pages
 
-Esta es una aplicación base construida con Vue 3, Vite, Vue Router y Pinia. Perfecta para usar como punto de partida para nuevos proyectos.
+Esta es una aplicación base construida con Vue 3, Vite, Vue Router y Pinia. Perfecta para usar como punto de partida para nuevos proyectos con despliegue automático en GitHub Pages.
 
 ## 🚀 Características
 
@@ -10,6 +10,23 @@ Esta es una aplicación base construida con Vue 3, Vite, Vue Router y Pinia. Per
 - **Pinia** para gestión de estado
 - **Bootstrap 5** para estilos
 - **Bootstrap Icons** incluidos
+- **GitHub Actions** configurado para deploy automático
+- **GitHub Pages** listo para usar
+
+## 🎯 Uso como Plantilla
+
+### Opción 1: Usar como Template en GitHub
+1. Haz clic en "Use this template" en GitHub
+2. Crea tu nuevo repositorio
+3. Clona el nuevo repositorio
+4. Ejecuta `npm install`
+5. Habilita GitHub Pages en Settings > Pages > Source: GitHub Actions
+
+### Opción 2: Fork y Personalizar
+1. Haz fork de este repositorio
+2. Cambia el nombre en GitHub Settings
+3. Actualiza `vite.config.js` con el nuevo nombre del repositorio
+4. Personaliza según tus necesidades
 
 ## 📦 Instalación
 
@@ -61,4 +78,4 @@ Este proyecto está configurado como una base limpia. Puedes:
 
 ## 🌐 Demo
 
-La aplicación está desplegada en: [https://jordigis.github.io/DyD/](https://jordigis.github.io/DyD/)
+La aplicación está desplegada en: [https://jordigis.github.io/AppBaseVueAndGitHubPages/](https://jordigis.github.io/AppBaseVueAndGitHubPages/)
